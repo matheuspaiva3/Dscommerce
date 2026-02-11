@@ -21,6 +21,8 @@ public class Order {
     @JoinColumn(name = "client_id")
     private User client;
 
+    public Order(){
+    }
     public Order(Long id, User client, OrderStatus status, Instant moment) {
         this.id = id;
         this.client = client;
